@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+
+<head>
+<title>Aina's Personal Website</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="background-decoration">
+
+<span></span>
+<span></span>
+<span></span>
+<span></span>
+<span></span>
+
+</div>
+   
+<nav>
+<div class="logo">
+<a href="index.html">
+<img src="images/logo.png">
+</a>
+</div>
+
+<ul>
+<li><a href="index.html" class="active">Home</a></li>
+<li><a href="aboutme.html">About Me</a></li>
+<li><a href="family.html">My Family</a></li>
+<li><a href="friends.html">My Friends</a></li>
+<li><a href="education.html">Education</a></li>
+<li class="dropdown">
+<a href="#">Interests ▼</a>
+<ul class="dropdown-menu">
+<li><a href="interests.html">Interests</a></li>       
+<li><a href="music.html">Music</a></li>
+<li><a href="hobbies.html">Hobbies</a></li>
+</ul>
+
+</li>
+
+</ul>
+</ul>
+</nav>
+
+<section class="hero">
+
+<h1>Welcome to My Personal Website!</h1>
+
+<p>
+Hi! I'm Aina. Thank you for visiting my website. Here you can learn more about my family, education, hobbies, interests, and my personal journey. Enjoy!
+</p>
+
+</section>
+
+<section class="slider-section">
+
+<div class="slider-container">
+<img class="slides fade" src="images/lab.jpg">
+<img class="slides fade" src="images/family1.jpeg">
+<img class="slides fade" src="images/shadow.jpeg">
+<img class="slides fade" src="images/view5.jpeg">
+<img class="slides fade" src="images/view1.jpeg">
+
+
+<a class="prev" onclick="changeSlide(-1)">❮</a>
+<a class="next" onclick="changeSlide(1)">❯</a>
+</div>
+
+<div class="dots-container">
+<span class="dot" onclick="currentSlide(1)"></span>
+<span class="dot" onclick="currentSlide(2)"></span>
+<span class="dot" onclick="currentSlide(3)"></span>
+<span class="dot" onclick="currentSlide(4)"></span>
+<span class="dot" onclick="currentSlide(5)"></span>
+
+</div>
+
+</section>
+
+<section class="intro">
+
+<h2>About This Website</h2>
+
+<p>
+"This website was created as a personal portfolio to share information about myself, my background, education, hobbies, interests, and memorable experiences"
+</p>
+
+</section>
+
+<div class="divider"></div>
+
+
+<section class="video-section">
+
+<h2>Come watch my video!</h2>
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/2hmNxYx9xWA?si=Ns2GyXACOzSw6eH5" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</section>
+
+
+<footer>
+<p>
+© 2026 Aina's Personal Website
+</p>
+</footer>
+
+<button id="topBtn">🦋</button>
+
+<script src="js/script.js"></script>
+
+</body>
+
+</html>
